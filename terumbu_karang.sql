@@ -218,3 +218,7 @@ create table Menggunakan (
 		constraint menggunakan_peralatan_fk foreign key (id_peralatan)
 				references peralatan (id_peralatan)
 );
+
+insert into menggunakan values (
+		'1344', '200'
+);
