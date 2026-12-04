@@ -184,7 +184,8 @@ create table Organisasi_Mitra (
 -- Tabel Laporan --
 create table Laporan (
 		id_laporan varchar2(20) not null,
-		tanggal_laporan date
+		tanggal_laporan date not null,
+		constraint laporan_pk primary key (id_laporan)
 );
 
 -- Tabel Penugasan_Personel (intersection antara Personel dan Kegiatan_Konservasi) --
@@ -217,12 +218,4 @@ create table Menggunakan (
 				references personel (id_personel),
 		constraint menggunakan_peralatan_fk foreign key (id_peralatan)
 				references peralatan (id_peralatan)
-);
-
-insert into menggunakan values (
-		'1344', '200'
-);
-
-insert into menggunakan values (
-		'1456', '234'
 );
