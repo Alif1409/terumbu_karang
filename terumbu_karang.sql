@@ -219,4 +219,4 @@ create table Menggunakan (
 				references peralatan (id_peralatan)
 );
 
--- halo nama saya alip, saya dari magelang
+-- halo nama saya alip, saya dari magelang 
