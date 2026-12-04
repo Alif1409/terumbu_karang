@@ -218,3 +218,5 @@ create table Menggunakan (
 		constraint menggunakan_peralatan_fk foreign key (id_peralatan)
 				references peralatan (id_peralatan)
 );
+
+-- halo nama saya alip, saya dari magelang
