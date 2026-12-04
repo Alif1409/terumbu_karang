@@ -1,3 +1,10 @@
+-- Anggota Kelompok:
+-- 1. Nadia Lailatun (24060125120011)
+-- 2. Muhammad Rafa Arkazora Hidayat (2406125120015)
+-- 3. Fatha Shaumu Muhammad Aliftha (24060125120024)
+-- 4. Muhammad Reza Alfiansyah (24060125130051)
+-- 5. Azka Hamda Abida (24060125140160)
+
 -- Tabel Lokasi_Konservasi --
 create table lokasi_konservasi (
     id_lokasi varchar2(20) not null,
@@ -211,4 +218,3 @@ create table Menggunakan (
 		constraint menggunakan_peralatan_fk foreign key (id_peralatan)
 				references peralatan (id_peralatan)
 );
-
