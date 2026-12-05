@@ -222,4 +222,6 @@ create table Menggunakan (
 insert into menggunakan values (
 		('1344', '200'),
 		('1234', '500'),
+		('1455', '700'),
+		('1345', '800')
 );
